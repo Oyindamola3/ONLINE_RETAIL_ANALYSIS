@@ -45,6 +45,15 @@ The dashboard includes:
 - Top customers were identified based on purchasing activity.
 - Country level analysis showed where most sales were generated.
 
+📊 Dashboard Preview
+
+ Dashboard 1
+
+![Dashboard 1](ONLINE%20RETAIL%20DASHBOARD%201.png)
+Dashboard 2
+
+![Dashboard 2](%20RETAIL%20DONLINEASHBOARD%202.png)
+
  📂 Project Files
 
 Due to GitHub's file size limitations, the complete project files are available on Google Drive.
