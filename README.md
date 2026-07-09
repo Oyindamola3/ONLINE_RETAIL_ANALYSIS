@@ -52,7 +52,7 @@ The dashboard includes:
 ![Dashboard 1](ONLINE%20RETAIL%20DASHBOARD%201.png)
 Dashboard 2
 
-![Dashboard 2](%20RETAIL%20DONLINEASHBOARD%202.png)
+![Dashboard 2](ONLINE%20RETAIL%20DASHBOARD%202.png)
 
  📂 Project Files
 
