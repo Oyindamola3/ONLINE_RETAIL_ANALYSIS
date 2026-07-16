@@ -1,63 +1,88 @@
-🛒 Online Retail Sales Analysis
+# 🛒 Online Retail Analysis
 
- 📌 Project Overview
+## 📌 Project Overview
 
-This project analyzes an online retail transactions dataset using PostgreSQL and Microsoft Excel. The objective was to clean raw sales data, perform exploratory data analysis (EDA), and build interactive dashboards that provide insights into sales performance, customer activity, and product trends.
+This project analyzes an Online Retail Transactions dataset using **PostgreSQL**, **Microsoft Excel**, and **Jupyter Notebook**. The project focuses on cleaning raw sales data, performing exploratory data analysis (EDA), and building interactive dashboards to uncover insights into sales performance, customer behavior, product performance, and purchasing trends.
 
-🛠️ Tools Used
+---
+
+## 🛠️ Tools Used
 
 - PostgreSQL
 - Microsoft Excel
-- Pivot Tables
-- Pivot Charts
-- Slicers
-  
- 🧹 Data Cleaning
+- Jupyter Notebook
+
+---
+
+## 🧹 Data Cleaning
 
 The dataset was cleaned in PostgreSQL by:
 
 - Removing duplicate records
 - Handling missing values
-- Removing invalid quantities and prices
+- Removing invalid quantities and unit prices
 - Standardizing data for analysis
 - Preparing a clean dataset for reporting
 
- 📊 Key Performance Indicators (KPIs)
+## 📊 Key Performance Indicators (KPIs)
 
-- Total Revenue
-- Total Orders
-- Total Customers
-- Average Order Value
+### Dashboard 1 – Sales Performance
 
- 📈 Dashboard Highlights
+- 💰 Total Revenue
+- 🛒 Total Orders
+- 👥 Total Customers
+- 💵 Average Order Value
 
-The dashboard includes:
+### Dashboard 2 – Product & Order Performance
 
-- Monthly Sales Trend
-- Top 10 Products
-- Top 10 Customers
-- Top 10 Countries by Sales
+- 📦 Total Quantity Sold
+- 📄 Total Products
+- 🛍️ Total Orders
+- ⚖️ Average Quantity per Order
 
- 💡 Key Insights
+## 📈 Dashboard Highlights
 
-- Sales performance was analyzed over time to identify monthly trends.
-- The highest performing products were identified based on sales.
-- Top customers were identified based on purchasing activity.
-- Country level analysis showed where most sales were generated.
+### 📊 Dashboard 1 – Sales Performance
 
-📊 Dashboard Preview
+- Monthly Revenue Trend
+- Top Customers by Revenue
+- Top Products by Revenue
+- Top Countries by Revenue
 
- Dashboard 1
+### 📊 Dashboard 2 – Product & Order Performance
 
-![Dashboard 1](ONLINE%20RETAIL%20DASHBOARD%201.png)
-Dashboard 2
+- Top Products by Quantity Sold
+- Top Countries by Quantity Sold
+- Monthly Orders Trend
+- Average Quantity by Month
 
-![Dashboard 2](ONLINE%20RETAIL%20DASHBOARD%202.png)
 
- 📂 Project Files
+## 🔍 Key Insights
 
-Due to GitHub's file size limitations, the complete project files are available on Google Drive.
+- Revenue increased significantly during the final months of 2011, with November recording the highest sales.
+- The United Kingdom generated the highest revenue and product sales.
+- A small number of customers contributed a significant portion of total revenue.
+- Top-selling products generated a large share of overall sales.
+- Customer purchasing activity showed clear seasonal trends.
+- Monthly order volumes generally increased throughout the year before declining slightly in December.
+- Average quantity per order remained relatively stable across most months.
+- Product demand varied across countries, with a few markets accounting for the majority of sales.
 
-Google Drive Folder
+## 🖼️ Dashboard Preview
 
-https://drive.google.com/drive/folders/1Ui-xdHg4MkYebwB2Z8gG_8EP407CWyjG?usp=drive_link
+### Dashboard 1 – Sales Performance
+
+![Dashboard 1](Dashboard%201.png)
+
+### Dashboard 2 – Product & Order Performance
+
+![Dashboard 2](Dashboard%202.png)
+
+
+## 👩‍💻 Author
+
+**Giwa Halimat**
+
+Petroleum Chemistry Graduate | Data Analytics Intern | Aspiring Energy Data Analyst
+
+⭐ If you found this project interesting, feel free to explore the repository and connect with me.
